@@ -1,10 +1,10 @@
 
-# Try [Data-whisperer](https://llm-sql-chatbot.vercel.app/) chatbot's UI.
+# Try [LLM Chatbot](https://llm-sql-chatbot.vercel.app/) chatbot's UI.
 
 
 ## 1. Project Overview
 
-This is a full-stack web application built to fulfill the requirements of the **"LLM-Powered Chatbot with FastAPI and SQL Integration"** assignment. It enables users to query a PostgreSQL database using natural language.
+This is a application built to fulfill the requirements of the **"LLM-Powered Chatbot with FastAPI and SQL Integration"** assignment. It enables users to query a PostgreSQL database using natural language.
 
 The application uses:
 - A **Groq-hosted LLM** (Llama 3) to convert natural language to SQL queries.
@@ -15,14 +15,9 @@ The application uses:
 
 ## 2. Application Screenshots
 
-### Main User Interface  
-Users enter natural language queries here.  
-![Main UI](UI.png)
-
-
 ### Successful Query Response  
 Displays the generated SQL and retrieved results.  
-![Main UI](example_query.png)
+![Main UI](UI.png)
 
 
 ---
@@ -36,12 +31,6 @@ Displays the generated SQL and retrieved results.
 - ✔️ **Groq LLM Integration** using Llama 3 to generate SQL queries.
 - ✔️ **Sample Data**: Database seeded with 5+ entries.
 - ✔️ **End-to-End Functionality**: Full flow from user input → SQL → results.
-
-### ✅ Bonus Points Completed
-- ✔️ **Logging** of queries and generated SQL.
-- ✔️ **Error Handling** for invalid queries.
-- ✔️ **Environment Variables** for secure credentials.
-- ✔️ **API Security** via API key in request headers.
 
 ---
 
@@ -70,15 +59,7 @@ Displays the generated SQL and retrieved results.
 
 ## 6. Project Setup and Execution
 
-### 🔧 Setup Instructions
-
-#### 1. Clone the Repository
-```bash
-git clone https://github.com/Aditya23770/llm-sql-chatbot
-cd llm-sql-chatbot
-```
-
-#### 2. Backend Setup
+#### 1. Backend Setup
 ```bash
 # Create virtual environment
 python -m venv venv
@@ -107,7 +88,7 @@ API_KEY="your_chosen_secret_api_key"
 psql -d your_database -U your_user -f schema.sql
 ```
 
-#### 3. Frontend Setup
+#### 2. Frontend Setup
 ```bash
 cd frontend
 npm install

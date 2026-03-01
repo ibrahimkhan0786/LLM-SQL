@@ -17,4 +17,5 @@ INSERT INTO customers (name, gender, location) VALUES
 ('Arjun Mehta', 'Male', 'Mumbai'),
 ('Sneha Reddy', 'Female', 'Hyderabad'),
 ('Vikram Patel', 'Male', 'Ahmedabad'),
+('Ibrahim Khan', 'Male', 'Noida'),
 ('Ananya Joshi', 'Female', 'Mumbai');
