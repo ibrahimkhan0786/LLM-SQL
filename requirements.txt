@@ -1,0 +1,15 @@
+fastapi==0.116.1
+starlette==0.47.2
+uvicorn[standard]==0.35.0
+
+sqlalchemy==2.0.41
+psycopg2-binary==2.9.10
+
+pydantic==2.11.7
+pydantic-settings==2.3.4
+python-dotenv==1.1.1
+
+groq==0.30.0
+httpx==0.28.1
+
+typing_extensions==4.14.1
